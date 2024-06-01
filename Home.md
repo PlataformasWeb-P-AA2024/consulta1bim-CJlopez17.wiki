@@ -87,3 +87,5 @@ insertar imagen**
 MongoDB. (s.f). Que es MongoDB? https://www.mongodb.com/es/company/what-is-mongodb
 
 Robledano, A. (2023, 14 abril). Qué es MongoDB. OpenWebinars.net. https://openwebinars.net/blog/que-es-mongodb/
+
+Drake, M. (2020, 11 septiembre). Cómo instalar MongoDB en Ubuntu 20.04. DigitalOcean. https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-20-04-es
