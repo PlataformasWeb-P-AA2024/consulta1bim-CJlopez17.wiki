@@ -8,7 +8,11 @@ Es una base de datos orientada a docuemntos. Esto quiere decir que en lugar de g
 Uno de los aspectos mas importantes a tener en cuenta de MongoDB es que se trata de un sistema de gestión de Bases de datos NoSQL, por lo que su funcionamiento es drásticamente distinto al de MySQL, MariaDB o PostgreSQL. 
 
 ## Instalación en Ubuntu 22.04 Lts.
+# 1. Instalar MongoDB.
+Para comenzar, importe la clave pública GPG para la última verción
 
+
+ 
 
 
 
